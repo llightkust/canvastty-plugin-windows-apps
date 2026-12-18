@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8">
+<title>Windows Apps</title>
+<link rel="stylesheet" href="style.css">
+<body>
+<header><strong>Windows Apps</strong><button id="open" hidden>Открыть карточку</button><button id="back" hidden>Вернуть на рабочий стол</button></header>
+<main hidden>
+  <div><input type="search" aria-label="Поиск" placeholder="Название окна или процесса"><button id="refresh">Обновить</button><button id="pick">Запустить .exe…</button></div>
+  <p role="status"></p>
+  <section aria-label="Открытые окна"></section>
+</main>
+<script src="canvastty-plugin://host/sdk.js"></script>
+<script src="app.js"></script>
+</body></html>

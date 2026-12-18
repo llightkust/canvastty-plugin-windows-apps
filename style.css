@@ -1,0 +1,17 @@
+* { box-sizing:border-box }
+body { color-scheme:dark; background:#161920; color:#eef0f6; margin:0; font:14px "Segoe UI",sans-serif }
+header,div { display:flex; align-items:center; gap:10px }
+header { height:60px; padding:0 16px; background:#20242d; justify-content:space-between }
+main { padding:16px }
+button,input { background:#323845; color:inherit; border:none; padding:10px 14px; border-radius:8px; font:inherit }
+input { flex:1; min-width:70px; background:#101217 }
+button { cursor:pointer }
+button:hover { background:#465264 }
+button:disabled { opacity:.5; cursor:wait }
+#pick,#open { background:#96d9c9; color:#142725; font-weight:600 }
+p { color:#bdc8db; line-height:1.5 }
+section { display:grid; gap:5px }
+section button { display:grid; grid-template-columns:28% 1fr auto; align-items:center; text-align:left; gap:14px; background:#222730 }
+span,b { text-overflow:ellipsis; overflow:hidden; white-space:nowrap }
+b { color:#abdbed }
+@media(max-width:540px) { div { flex-wrap:wrap } input { flex-basis:100% } }

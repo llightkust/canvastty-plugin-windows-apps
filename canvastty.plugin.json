@@ -1,0 +1,49 @@
+{
+  "apiVersion": 2,
+  "id": "io.github.llightkust.windows-apps",
+  "name": "Windows Apps",
+  "version": "0.1.0",
+  "description": "Embed a running Windows window or pick a local executable to launch.",
+  "author": "llightkust",
+  "platforms": [
+    "canvastty"
+  ],
+  "minHostVersion": "2.0.0",
+  "permissions": [
+    "desktop:embed"
+  ],
+  "contributions": [
+    {
+      "id": "launch",
+      "kind": "home-widget",
+      "title": "Windows Apps",
+      "entry": "index.html",
+      "defaultSize": {
+        "columns": 4,
+        "rows": 2
+      }
+    },
+    {
+      "id": "windows",
+      "kind": "canvas-app",
+      "title": "Windows Apps",
+      "entry": "index.html",
+      "defaultSize": {
+        "width": 1100,
+        "height": 770
+      },
+      "minSize": {
+        "width": 480,
+        "height": 320
+      }
+    }
+  ],
+  "services": [
+    {
+      "id": "picker",
+      "entry": "picker.mjs",
+      "title": "Windows EXE picker",
+      "description": "Run an EXE selected in a native Windows dialog. Not needed for open windows."
+    }
+  ]
+}
